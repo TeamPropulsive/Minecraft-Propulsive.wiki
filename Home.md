@@ -1,3 +1,3 @@
-Welcome to the Propulsive wiki!
+Welcome to the Propulsive wiki and documentation!
 
 [to-do]
